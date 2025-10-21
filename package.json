@@ -1,0 +1,51 @@
+{
+  "name": "docusaurus-plugin-obsidian-vault",
+  "version": "1.0.0",
+  "description": "A Docusaurus plugin to integrate Obsidian vaults with automatic content transformation, wikilink conversion, and callout support",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "docusaurus",
+    "plugin",
+    "obsidian",
+    "vault",
+    "markdown",
+    "wikilinks",
+    "knowledge-base",
+    "documentation",
+    "obsidian-md",
+    "second-brain"
+  ],
+  "author": "gl0bal01",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gl0bal01/docusaurus-plugin-obsidian-vault.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gl0bal01/docusaurus-plugin-obsidian-vault/issues"
+  },
+  "homepage": "https://github.com/gl0bal01/docusaurus-plugin-obsidian-vault#readme",
+  "peerDependencies": {
+    "@docusaurus/core": "^3.0.0",
+    "@docusaurus/types": "^3.0.0"
+  },
+  "devDependencies": {
+    "@docusaurus/core": "3.8.1",
+    "@docusaurus/types": "3.8.1",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

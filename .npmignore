@@ -1,0 +1,29 @@
+# Source files (we ship the compiled lib/ directory)
+src/
+tsconfig.json
+
+# Development files
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build artifacts
+*.tsbuildinfo
+
+# Git
+.git/
+.gitignore
